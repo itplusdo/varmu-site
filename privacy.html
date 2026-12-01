@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varmu — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="./">Varmu</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="#uk">Українська</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Effective date: October 25, 2026</p>
+
+  <p>This policy explains what data the Varmu backup program ("Varmu") uses, in particular data from Google accounts,
+    and what happens to it. Varmu is a program that runs on the user's own Windows computer. The developers of Varmu do
+    not operate any server for it and do not receive, collect or store any data of its users.</p>
+
+  <h2>1. Data that stays on your computer</h2>
+  <p>Varmu keeps its settings, the list of backup jobs and its logs in its own folder on the computer
+    (%ProgramData%\Varmu), which only the system and the administrators of the computer can open. Passwords and access
+    keys in it are encrypted with Windows Data Protection (DPAPI). Logs contain file paths and the results of backups,
+    never passwords or access keys. None of this is sent anywhere by Varmu.</p>
+
+  <h2>2. Google user data</h2>
+  <p>Google Drive is used only if the user connects their own Google account in Varmu. Varmu requests a single
+    permission, <strong>drive.file</strong> ("See, edit, create, and delete only the specific Google Drive files you use
+    with this app"). With it Varmu can access only the files and folders it has created itself; it cannot see or change
+    any other files in the user's Google Drive.</p>
+
+  <h3>What Varmu accesses and why</h3>
+  <ul>
+    <li><strong>Files and folders created by Varmu</strong> — to upload backups into the folder the user chose, to read
+      them for the next incremental backup, for verification and for restoring files, and to delete old backups
+      according to the rotation settings chosen by the user. Old backups are deleted permanently (not moved to the trash),
+      so that they do not keep using the user's storage.</li>
+    <li><strong>The storage quota of the account</strong> (used and total space) — to show the free space and to decide
+      whether an old backup has to be deleted before a new one fits.</li>
+    <li><strong>The email address of the account</strong> — to show the user which account is connected, and to make
+      sure that signing in again is done with the same account.</li>
+  </ul>
+
+  <h3>How it is stored</h3>
+  <p>After the user signs in, Varmu keeps the access key that Google gives (a refresh token) and the email address of
+    the account only on the user's computer, in the protected folder described above; the access key is encrypted with
+    DPAPI. The access key is never written to logs, never shown in the program window and never exported with the
+    settings.</p>
+
+  <h3>Sharing</h3>
+  <p>Varmu transfers data only between the user's computer and Google, over encrypted connections (HTTPS). Google user
+    data is not transferred to the developers of Varmu or to any third party, is not sold, is not used for advertising
+    and is not used to train artificial intelligence or machine learning models. No person reads it.</p>
+  <p class="note">Varmu's use and transfer of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+  <h3>The content of backups</h3>
+  <p>Backups contain the files that the user chose to back up. Unless the user sets an archive password or file
+    encryption in the backup job, the files are stored in Google Drive unencrypted; the names of files and the list of
+    files of each backup (its manifest) are never encrypted. Varmu warns about this when such a job is set up. Data in
+    Google Drive is also subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>3. Removing access and data</h2>
+  <ul>
+    <li>In Varmu: <em>Settings → Cloud storage accounts → Remove</em> withdraws the access of Varmu at Google and deletes
+      the access key from the computer.</li>
+    <li>At any time in the Google account: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+      → Varmu → remove access.</li>
+    <li>The backups themselves stay in the user's Google Drive until the user deletes the folder of Varmu there.</li>
+    <li>Uninstalling Varmu and deleting its folder %ProgramData%\Varmu removes everything Varmu kept on the computer.</li>
+  </ul>
+
+  <h2>4. No tracking</h2>
+  <p>Varmu contains no telemetry, analytics or advertising. These web pages use no cookies, scripts or counters.</p>
+
+  <h2>5. Children</h2>
+  <p>Varmu is a tool for administrators of computers and is not directed at children under 13.</p>
+
+  <h2>6. Changes</h2>
+  <p>Changes of this policy are published on this page with a new effective date.</p>
+
+  <h2>7. Contact</h2>
+  <p><a href="mailto:hikingupua@gmail.com">hikingupua@gmail.com</a></p>
+
+  <section class="lang" id="uk" lang="uk">
+    <h1>Політика конфіденційності</h1>
+    <p class="updated">Діє з 25 жовтня 2026 року</p>
+
+    <p>Ця політика пояснює, які дані використовує програма резервного копіювання Varmu («Varmu»), зокрема дані облікових записів
+      Google, і що з ними відбувається. Varmu працює на власному комп'ютері користувача з Windows. Розробники Varmu не мають для неї
+      жодного сервера і не отримують, не збирають і не зберігають даних її користувачів.</p>
+
+    <h2>1. Дані, що лишаються на вашому комп'ютері</h2>
+    <p>Varmu зберігає налаштування, список завдань бекапу і журнали у власній папці на комп'ютері (%ProgramData%\Varmu), яку можуть
+      відкрити лише система й адміністратори комп'ютера. Паролі й ключі доступу в ній зашифровані засобами захисту даних Windows
+      (DPAPI). Журнали містять шляхи до файлів і результати бекапів, але ніколи — паролі чи ключі доступу. Varmu нічого з цього нікуди
+      не надсилає.</p>
+
+    <h2>2. Дані користувачів Google</h2>
+    <p>Google Drive використовується лише тоді, коли користувач сам підключає у Varmu свій обліковий запис Google. Varmu просить один
+      дозвіл — <strong>drive.file</strong> («Переглядати, редагувати, створювати й видаляти лише ті файли Google Диска, які ви
+      використовуєте в цьому додатку»). З ним Varmu має доступ лише до файлів і папок, створених нею самою; інших файлів на Google
+      Drive користувача вона не бачить і не змінює.</p>
+
+    <h3>До чого Varmu має доступ і навіщо</h3>
+    <ul>
+      <li><strong>Файли й папки, створені Varmu</strong> — щоб вивантажувати бекапи в папку, вибрану користувачем, читати їх для
+        наступного інкрементного бекапу, перевірки й відновлення файлів і видаляти старі бекапи згідно з налаштуваннями ротації, які
+        вибрав користувач. Старі бекапи видаляються остаточно (не в кошик), щоб не займати місце користувача.</li>
+      <li><strong>Квота сховища облікового запису</strong> (використане й загальне місце) — щоб показати вільне місце і вирішити, чи
+        треба видалити старий бекап, перш ніж записати новий.</li>
+      <li><strong>Адреса електронної пошти облікового запису</strong> — щоб показати користувачеві, який обліковий запис підключено,
+        і переконатися, що повторний вхід виконано тим самим обліковим записом.</li>
+    </ul>
+
+    <h3>Як це зберігається</h3>
+    <p>Після входу Varmu зберігає ключ доступу, який видає Google (refresh token), і адресу облікового запису лише на комп'ютері
+      користувача, у захищеній папці, описаній вище; ключ доступу зашифровано DPAPI. Ключ доступу ніколи не записується в журнали, не
+      показується у вікні програми і не експортується разом з налаштуваннями.</p>
+
+    <h3>Передавання даних</h3>
+    <p>Varmu передає дані лише між комп'ютером користувача і Google, зашифрованими з'єднаннями (HTTPS). Дані користувачів Google не
+      передаються розробникам Varmu чи будь-яким третім особам, не продаються, не використовуються для реклами і для навчання моделей
+      штучного інтелекту чи машинного навчання. Жодна людина їх не читає.</p>
+    <p class="note">Використання й передавання Varmu інформації, отриманої з API Google, відповідатиме
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Політиці щодо даних користувачів сервісів API
+      Google</a>, зокрема вимогам обмеженого використання (Limited Use).</p>
+
+    <h3>Вміст бекапів</h3>
+    <p>Бекапи містять файли, які користувач вирішив зберігати. Якщо в завданні не задано пароль на архів чи шифрування файлів, файли
+      зберігаються на Google Drive незашифрованими; назви файлів і перелік файлів кожного бекапу (його маніфест) не шифруються ніколи.
+      Varmu попереджає про це під час налаштування такого завдання. На дані в Google Drive поширюється також
+      <a href="https://policies.google.com/privacy">Політика конфіденційності Google</a>.</p>
+
+    <h2>3. Відкликання доступу і видалення даних</h2>
+    <ul>
+      <li>У Varmu: <em>Налаштування → Облікові записи хмарних сховищ → Видалити</em> відкликає доступ Varmu в Google і видаляє ключ
+        доступу з комп'ютера.</li>
+      <li>Будь-коли в обліковому записі Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+        → Varmu → вилучити доступ.</li>
+      <li>Самі бекапи лишаються на Google Drive користувача, доки користувач не видалить там папку Varmu.</li>
+      <li>Видалення Varmu та її папки %ProgramData%\Varmu прибирає все, що Varmu зберігала на комп'ютері.</li>
+    </ul>
+
+    <h2>4. Жодного стеження</h2>
+    <p>Varmu не містить телеметрії, аналітики чи реклами. Ці вебсторінки не використовують cookies, скриптів чи лічильників.</p>
+
+    <h2>5. Діти</h2>
+    <p>Varmu — інструмент для адміністраторів комп'ютерів і не призначена для дітей до 13 років.</p>
+
+    <h2>6. Зміни</h2>
+    <p>Зміни цієї політики публікуються на цій сторінці з новою датою набрання чинності.</p>
+
+    <h2>7. Контакт</h2>
+    <p><a href="mailto:hikingupua@gmail.com">hikingupua@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>Varmu · <a href="./">Home</a> · <a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>
